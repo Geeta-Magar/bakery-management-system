@@ -1,0 +1,463 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff3e0;
+  padding-top: 80px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8b195;
+  padding: 10px 40px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Logo */
+.navbar .logo img {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+/* Nav links */
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-links a {
+  text-decoration: none;
+  color: #6d4c41;
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff6f61;
+}
+
+/* Login Button (FIXED) */
+.navbar .login-btn {
+  background: #6d4c41;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  margin-left: 20px;   /* spacing from links */
+  white-space: nowrap; /* prevents stretching */
+}
+
+.navbar .login-btn:hover {
+  background: #5a3d31;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .login-btn {
+    margin-top: 10px;
+  }
+}
+
+/* Center the form on the page */
+body.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;              /* full viewport height */
+  margin: 0;
+  background: linear-gradient(to right, #f8b195, #fcefe3);
+  font-family: Arial, sans-serif;
+}
+
+/* Container styling */
+.register-container {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 320px;
+  text-align: left;
+  background-color: peachpuff;
+}
+
+/* Heading */
+.register-container h2 {
+  margin-bottom: 20px;
+  color: #6d4c41;
+  text-align: center;
+}
+
+/* Labels */
+.register-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #5a3d31;
+}
+
+/* Inputs */
+.register-container input,
+.register-container select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Input focus effect */
+.register-container input:focus,
+.register-container select:focus {
+  outline: none;
+  border-color: #f8b195;
+  box-shadow: 0 0 5px rgba(248, 177, 149, 0.5);
+}
+
+/* Button */
+.register-container button {
+  width: 100%;
+  padding: 10px;
+  background: #6d4c41;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button hover */
+.register-container button:hover {
+  background: #5a3d31;
+}
+
+
+
+/* Login box */
+.login-container {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+  background-color:peachpuff;
+
+}
+
+/* Center the login form */
+body .login-page {
+  display: flex;
+  justify-content: center;   /* Horizontally center */
+  align-items: center;       /* Vertically center */
+  height: 100vh;             /* Full viewport height */
+  margin: 0;                 /* Remove default body margin */
+  background-color: #fcefe3; /* Optional: soft background */
+}
+
+/* Heading */
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #6d4c41;
+}
+
+/* Inputs */
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Input focus effect */
+.login-container input:focus {
+  outline: none;
+  border-color: #f8b195;
+  box-shadow: 0 0 5px rgba(248, 177, 149, 0.5);
+}
+
+/* Button */
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background: #6d4c41;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button hover */
+.login-container button:hover {
+  background: #5a3d31;
+}
+
+
+
+/* Slider Section */
+.slider {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Each slide */
+.slide {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Image */
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text */
+.slide-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+.slide-text h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.slide-text p {
+  font-size: 18px;
+}
+
+/* Bakery Items Section */
+.products-bakery-items {
+  padding: 50px 20px;
+  background: #fff3e0;
+  text-align: center;
+}
+
+.products-bakery-items h2 {
+  font-size: 32px;
+  color: #6d4c41;
+  margin-bottom: 30px;
+}
+
+/* Grid of products */
+.product-bakery-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bakery-items .image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.bakery-items .image-container img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Hide description by default */
+.bakery-items .image-container p {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  font-size: 14px;
+  padding: 10px;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: all 0.3s ease;
+  margin: 0;
+  border-radius: 0 0 10px 10px;
+}
+
+/* Show description on hover */
+.bakery-items .image-container:hover p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.image-container:hover img{
+  filter:brightness(70%);
+}
+ 
+
+/* Individual card */
+.bakery-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative; /* important for positioning the <p> */
+  overflow: hidden;
+}
+
+.bakery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.bakery-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.bakery-card h3 {
+  color: #6d4c41;
+  margin: 10px 0 5px;
+}
+
+/* Hide description by default */
+.bakery-card p {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  font-size: 14px;
+  padding: 10px;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: all 0.3s ease;
+  border-radius: 0 0 10px 10px;
+}
+
+/* Show description on hover */
+.bakery-card:hover p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .slide-text h1 { font-size: 28px; }
+  .slide-text p { font-size: 16px; }
+}
+
+/* Products */
+.products {
+  padding: 50px;
+  text-align: center;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.4s ease;
+}
+
+.card:hover img{
+  transform: scale(1.1) translateY(-5px);
+}
+
+.card button {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #f8b195, #f67280); /* gradient */
+  color: white;
+  border: none;
+  border-radius: 25px; /* pill shape */
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card button:hover {
+  background: linear-gradient(135deg, #f67280, #c06c84); /* deeper gradient */
+  transform: scale(1.05); /* slight grow */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+
+/* About */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px;
+}
+
+.about img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  background: #6d4c41;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
