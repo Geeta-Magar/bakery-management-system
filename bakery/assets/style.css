@@ -1,0 +1,244 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff3e0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;   /* space between logo, links, login */
+  align-items: center;              /* vertically center all items */
+  background: #f8b195;              /* bakery theme color */
+  padding: 10px 40px;               /* adjust top/bottom & left/right */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* subtle shadow */
+  position: sticky;                 /* sticks on top */
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.navbar .logo img {
+  height: 50px;       /* controls navbar height */
+  width: auto;        /* maintain aspect ratio */
+  display: block;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar .nav-links a {
+  text-decoration: none;
+  color: #6d4c41;
+  font-size:16px;
+  font-weight: bold;
+  transition:color 0.3s;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff6f61;    /* hover color accent */
+}
+
+
+.navbar .login-btn {
+  background: #6d4c41;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight:bold;
+  transition:background 0.3s;
+
+}
+
+navbar .nav-links a:hover {
+  color: #ff6f61;    /* hover color accent */
+}
+
+/* Responsive Example (Optional) */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .login-btn {
+    margin-top: 10px;
+  }
+}
+
+/* Slider Section */
+.slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.slide {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.slide-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  background: rgba(0,0,0,0.4);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.slide-text h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.slide-text p {
+  font-size: 18px;
+}
+
+/* Bakery Items Section */
+.products {
+  padding: 50px 20px;
+  background: #fff3e0;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 32px;
+  color: #6d4c41;
+  margin-bottom: 30px;
+}
+
+/* Grid of products */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual card */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #6d4c41;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.card button {
+  padding: 10px 20px;
+  background: #6d4c41;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card button:hover {
+  background: #5a3d31;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .slide-text h1 { font-size: 28px; }
+  .slide-text p { font-size: 16px; }
+}
+
+/* Products */
+.products {
+  padding: 50px;
+  text-align: center;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* About */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px;
+}
+
+.about img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  background: #6d4c41;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
